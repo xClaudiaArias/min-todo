@@ -1,3 +1,4 @@
-h1 {
-    color: red;
+input:checked + span {
+    text-decoration: line-through;
+    color: gray;
 }
