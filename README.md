@@ -11,7 +11,7 @@ Ultra minimalist daily task tracker.
 ## Folder structure
 -index.html
 -css/styles.css
--js/app.js
--js/storage.js
--js/ui.js
+-js/app.js (controls application)
+-js/storage.js (talks to localStorage)
+-js/ui.js (updates HTML)
 -assets/
